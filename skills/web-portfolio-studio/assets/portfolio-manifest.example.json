@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "title": "Example Studio Portfolio",
+  "language": "en",
+  "categories": [
+    {
+      "id": "creative",
+      "title": "Creative work",
+      "projectIds": [
+        "visual-concept",
+        "site-prototype"
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "Technology",
+      "projectIds": [
+        "workflow-demo",
+        "skill-example"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "visual-concept",
+      "title": "Visual identity concept",
+      "type": "design",
+      "status": "concept",
+      "visibility": "public",
+      "role": "Concept designer",
+      "summary": "A fictional identity exercise for an imaginary studio.",
+      "sections": [
+        "context",
+        "approach",
+        "deliverables"
+      ],
+      "deliverables": [
+        {
+          "label": "Moodboard concept",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "site-prototype",
+      "title": "Accessible site prototype",
+      "type": "web",
+      "status": "prototype",
+      "visibility": "public",
+      "role": "Designer and developer",
+      "summary": "A fictional example of a responsive site.",
+      "sections": [
+        "context",
+        "approach",
+        "validation"
+      ],
+      "tests": [
+        {
+          "name": "Keyboard navigation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "workflow-demo",
+      "title": "Workflow experiment",
+      "type": "automation",
+      "status": "in-progress",
+      "visibility": "public",
+      "role": "Workflow designer",
+      "summary": "An imaginary automation for testing structured inputs.",
+      "sections": [
+        "context",
+        "workflow",
+        "validation",
+        "limitations"
+      ],
+      "tests": [
+        {
+          "name": "Handle invalid input",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "skill-example",
+      "title": "Reusable writing skill example",
+      "type": "ai-skill",
+      "status": "concept",
+      "visibility": "public",
+      "role": "Skill author",
+      "summary": "A fictional reusable workflow for editing text.",
+      "sections": [
+        "context",
+        "workflow",
+        "resources",
+        "validation",
+        "limitations"
+      ],
+      "tests": [
+        {
+          "name": "Preserve source meaning",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

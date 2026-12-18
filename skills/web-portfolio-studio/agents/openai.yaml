@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web & Portfolio Studio"
+  short_description: "Design, build, and audit professional websites and portfolios."
+  default_prompt: "Use $web-portfolio-studio to turn this brief into an original, responsive, accessible, evidence-led website or portfolio. Verify the result and explain any limitations."

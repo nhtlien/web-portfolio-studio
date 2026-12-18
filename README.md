@@ -40,4 +40,3 @@ The example manifest contains fictional data, intentionally uses different secti
 The skill contains reusable methods and fictional examples only. Do not use it to reveal personal information, private portfolio material, confidential client assets, credentials, or nonpublic metrics. Design claims and implementation results should always be grounded in evidence actually available to the agent.
 
 This is an instructional skill, not a hosted website builder or certification tool. Its effectiveness depends on the agent, available tools, project inputs, and verification performed. Browser-level behavior must be evaluated on any site it produces.
-
